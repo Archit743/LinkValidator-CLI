@@ -1,0 +1,12 @@
+Integration Guide
+================
+
+Before starting, review these resources:
+
+1. Main documentation: https://docs.techcorp.com
+2. API reference: https://api.techcorp.com/reference
+3. Code samples: https://github.com/techcorp/samples
+4. Community examples: https://community.techcorp.com/examples
+5. Broken example link: https://broken-examples.fake-domain.com
+
+For enterprise customers, contact https://enterprise.techcorp.com
